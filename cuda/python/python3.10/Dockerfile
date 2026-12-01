@@ -11,5 +11,5 @@ RUN set -Eeuxo \
     && apt-get clean \
     && rm -rf /var/lib/apt/lists/*
 
-HEALTHCHECK CMD python3.10 --version && CMD python3.10 -m pip --help
+HEALTHCHECK CMD python3.10 --version && python3.10 -m pip --help
 CMD bash
