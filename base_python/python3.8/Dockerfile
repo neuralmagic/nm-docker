@@ -9,5 +9,5 @@ RUN set -Eeuxo \
     gcc curl \
     && apt-get clean
 
-HEALTHCHECK CMD python --version && CMD python -m pip --help
+HEALTHCHECK CMD python --version && python -m pip --help
 CMD bash
